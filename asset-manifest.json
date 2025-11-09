@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/multivendor-app/static/css/main.70940910.css",
+    "main.js": "/multivendor-app/static/js/main.02055b5a.js",
+    "index.html": "/multivendor-app/index.html",
+    "main.70940910.css.map": "/multivendor-app/static/css/main.70940910.css.map",
+    "main.02055b5a.js.map": "/multivendor-app/static/js/main.02055b5a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70940910.css",
+    "static/js/main.02055b5a.js"
+  ]
+}
